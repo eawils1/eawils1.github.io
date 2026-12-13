@@ -1,6 +1,6 @@
 {
-  "name": "One Long, Two Short",
-  "short_name": "One Long, Two Short",
+  "name": "Breakfast, Weather Permitting",
+  "short_name": "Breakfast, Weather Permitting",
   "scope": "./",
   "start_url": "./",
   "display": "standalone",
