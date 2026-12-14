@@ -1,6 +1,6 @@
 const root = self.registration.scope
 const prefix = 'linger-reader:' + encodeURIComponent(root) + ':'
-const edition = '9ca85b98c7e2f3ad4fabc331effcf67f'
+const edition = '04a5c6e6b259fa6472d7b7258c3b9020'
 const name = prefix + edition
 const assets = ["manifest.webmanifest","icon-180.png","icon-192.png","icon-512.png"].map(file => new URL(file, root).href)
 const index = new URL('index.html', root).href
